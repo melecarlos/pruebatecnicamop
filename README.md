@@ -1,5 +1,7 @@
 # API de Gestión de Puntos de Georreferencia - Prueba Técnica Backend
 
+**Repositorio:** [https://github.com/melecarlos/pruebatecnicamop](https://github.com/melecarlos/pruebatecnicamop)
+
 API RESTful desarrollada con Laravel 12 para la gestión de puntos de georreferencia en una aplicación de tráfico. Implementa autenticación JWT con Laravel Sanctum, operaciones CRUD protegidas, y búsquedas geoespaciales avanzadas usando PostgreSQL con PostGIS.
 
 ## 📋 Tabla de Contenidos
@@ -98,7 +100,7 @@ composer --version
 ### Paso 1: Clonar el Repositorio
 ```bash
 cd C:\wamp64\www
-git clone https://github.com/tu-usuario/pruebatecnicamop.git
+git clone https://github.com/melecarlos/pruebatecnicamop.git
 cd pruebatecnicamop
 ```
 
